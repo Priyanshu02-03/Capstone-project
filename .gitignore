@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Environment
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Data files
+data/*.pdf
+
+# Database
+*.db
+*.sqlite
+
+# Vector Database
+chroma_db/
+faiss_store/
+*.faiss
+*.pkl
+
+# Logs
+*.log
+
+# Docker
+.dockerignore
