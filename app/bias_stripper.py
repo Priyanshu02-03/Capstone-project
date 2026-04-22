@@ -7,7 +7,6 @@ try:
 except ImportError:
     _HAVE_FITZ = False
 
-
 class BiasStripper:
     """Remove PII from resumes and extract skills."""
 
